@@ -2,13 +2,13 @@
 
 Personal site documenting systems, servers, and everything I’m building.
 
-Live: https://byfrosti.github.io/build-log/
+https://byfrosti.github.io/build-log/
 
 ---
 
 ## About
 
-This is my learning space.
+This is my working log.
 
 I document:
 - projects
@@ -19,12 +19,32 @@ Everything here is built step by step.
 
 ---
 
-## Tech
+## Structure
+
+content/
+- 01_projects → real builds
+- 02_blog → thoughts and breakdowns
+- 03_notes → technical notes
+- 04_setup → environment and configs
+
+---
+
+## Stack
 
 - Quartz
 - Obsidian
 - GitHub Pages
 
 ---
+
+## Workflow
+
+Write → commit → push → deploy
+
+---
+
+## Status
+
+Active
 
 // still building

@@ -1,17 +1,30 @@
-# Quartz v4
+# build-log
 
-> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
+Personal site documenting systems, servers, and everything I’m building.
 
-Quartz is a set of tools that helps you publish your [digital garden](https://jzhao.xyz/posts/networked-thought) and notes as a website for free.
+Live: https://byfrosti.github.io/build-log/
 
-🔗 Read the documentation and get started: https://quartz.jzhao.xyz/
+---
 
-[Join the Discord Community](https://discord.gg/cRFFHYye7t)
+## About
 
-## Sponsors
+This is my learning space.
 
-<p align="center">
-  <a href="https://github.com/sponsors/jackyzha0">
-    <img src="https://cdn.jsdelivr.net/gh/jackyzha0/jackyzha0/sponsorkit/sponsors.svg" />
-  </a>
-</p>
+I document:
+- projects
+- debugging
+- systems and infrastructure
+
+Everything here is built step by step.
+
+---
+
+## Tech
+
+- Quartz
+- Obsidian
+- GitHub Pages
+
+---
+
+// still building

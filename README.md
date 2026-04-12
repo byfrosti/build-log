@@ -6,6 +6,27 @@ https://byfrosti.github.io/build-log/
 
 ---
 
+## Now
+
+- building and debugging an Open Tibia server (Canary) on WSL  
+- studying computer science (CS50)  
+- working on systems, networking, and self-hosted environments  
+
+---
+## Projects
+
+- Open Tibia Server (WSL) → ./content/01_projects/game-server/
+
+---
+
+## Recent
+
+- setup Quartz site and deployment  
+- wrote first project documentation  
+- debugging build system issues (CMake, Ninja, vcpkg)
+
+---
+
 ## About
 
 This is my working log.
